@@ -1,0 +1,21 @@
+{
+  "title": "romanticamaj/cinematic-deck",
+  "source_url": "https://github.com/romanticamaj/cinematic-deck",
+  "hook": [
+    "Free open-source tool",
+    "You can try today"
+  ],
+  "script": "Here's something you can actually see working. It's called cinematic-deck. Claude Code & Codex skill + engine: turn any talk, lesson or slide outline into a cinematic, story-driven 3D film deck — one offline HTML file. Showcase: A Taiwan Blue Magpie (11-lesson AI course). It's free and open source, so you can run it yourself. The code is on GitHub. Comment CINEMATI and I'll send you the link.",
+  "keyword": "CINEMATI",
+  "caption": "cinematic-deck: Claude Code & Codex skill + engine: turn any talk, lesson or slide outline into a cinematic, story-driven 3D film deck — one offline HTML file. Showcase: A Taiwan Blue Magpie (11-lesson AI course).\n\nComment CINEMATI and I'll send you the link.",
+  "hashtags": [],
+  "link": "https://github.com/romanticamaj/cinematic-deck",
+  "clips": [
+    {
+      "file": "footage/demo.mp4",
+      "start": 0,
+      "duration": 20
+    }
+  ],
+  "draft_mode": "template"
+}
